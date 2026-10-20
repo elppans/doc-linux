@@ -44,6 +44,7 @@ Indice:
 40) [Linux, Atalhos do Kitty Terminal e Sistema](linux_kitty.md)  
 41) [Linux, Ocultar usuário da tela de login](linux_ocultar_usuario_da_tela_de_login.md)  
 42) [Linux, GRUB fix NVME freeze PCIE-AER](linux_grub-fix-nvme-freeze-pcie-aer.md)  
+43) [Linux. TailScale e acesso SSH](linux_tailscale_e_acesso_ssh.md)  
 
 
 
