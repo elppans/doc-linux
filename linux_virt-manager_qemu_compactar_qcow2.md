@@ -1,4 +1,4 @@
-# Compactar qcow2
+# Linux. Virt-Manager e QEmu, compactar qcow2
 
 - **QEmu:**
 
