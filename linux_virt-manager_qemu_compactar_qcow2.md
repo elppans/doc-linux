@@ -44,6 +44,8 @@ Forma rápida:
 ```bash
 sudo virt-sparsify ubuntu22.04.qcow2 ubuntu22.04_compactado.qcow2
 ```
+>Comando pertence ao pacote "guestfs-tools" (Ubuntu)
+
 Ou em modo inplace:
 ```bash
 sudo virt-sparsify --in-place ubuntu22.04.qcow2
