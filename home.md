@@ -40,11 +40,12 @@ Indice:
 36) [Ubuntu Server, configuração da rede](ubuntu_server_rede.md)  
 37) [Ubuntu, Upgrade do 22.04 para 24,94](ubuntu_upgrade_2204_2404.md)  
 38) [Compartilhamento de Pastas e Performance no KVM/QEMU (Windows & Linux)](linux_virt_qemu_spice_compartilhamento_public.md)  
-39) [Linux, Erro AER: Análise e Solução](linux_pci_e_ssd_solução_erro_aer.md)  
-40) [Linux, Atalhos do Kitty Terminal e Sistema](linux_kitty.md)  
-41) [Linux, Ocultar usuário da tela de login](linux_ocultar_usuario_da_tela_de_login.md)  
-42) [Linux, GRUB fix NVME freeze PCIE-AER](linux_grub-fix-nvme-freeze-pcie-aer.md)  
-43) [Linux. TailScale e acesso SSH](linux_tailscale_e_acesso_ssh.md)  
+39) [Linux. Virt-Manager e QEmu, compactar **qcow2**](linux_virt-manager_qemu_compactar_qcow2.md)  
+40) [Linux, Erro AER: Análise e Solução](linux_pci_e_ssd_solução_erro_aer.md)  
+41) [Linux, Atalhos do Kitty Terminal e Sistema](linux_kitty.md)  
+42) [Linux, Ocultar usuário da tela de login](linux_ocultar_usuario_da_tela_de_login.md)  
+43) [Linux, GRUB fix NVME freeze PCIE-AER](linux_grub-fix-nvme-freeze-pcie-aer.md)  
+44) [Linux. TailScale e acesso SSH](linux_tailscale_e_acesso_ssh.md)  
 
 
 
